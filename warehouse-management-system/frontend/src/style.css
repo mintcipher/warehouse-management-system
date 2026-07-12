@@ -1,0 +1,16 @@
+/* ===== 全局 ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  width: 100%;
+  background: #F5F0E8;
+}
+
+body {
+  margin: 0;
+  font-family: 'Quicksand', 'Playfair Display', system-ui, -apple-system, sans-serif;
+}
